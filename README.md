@@ -14,8 +14,8 @@ A web app for discovering and joining campus clubs, built as a React learning pr
 - LocalStorage
 
 ## How to Run
-\`\`\`bash
+```bash
 npm install
 npm run dev
-\`\`\`
+```
 Then open `http://localhost:5173` in your browser.
